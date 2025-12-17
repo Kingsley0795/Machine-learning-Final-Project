@@ -6,7 +6,7 @@ This repository contains the final submission for the Machine Learning Project
 - Project report: project machine learning kingsley and kledi.docx
 - Presentation slides: Presentation for Machine Learning Final Assessment.pptx
 - R code: R studio code final assessment Kingsley and Kledi.R
-- Dataset: adult.data
+- Dataset: adult.data from the UCL Machine Learning Repository
 - Individual reflection: Reflection on group project Kingsley.docx
 
 ## How to run
